@@ -1,0 +1,271 @@
+<ImportExportXml version="9.2.25095.165" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.25095.165" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.25095.00165">
+  <SolutionManifest>
+    <UniqueName>VegasInventory</UniqueName>
+    <LocalizedNames>
+      <LocalizedName description="Vegas Inventory" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions />
+    <Version>1.0.0.1</Version>
+    <Managed>0</Managed>
+    <Publisher>
+      <UniqueName>PowerApps911</UniqueName>
+      <LocalizedNames>
+        <LocalizedName description="PowerApps911" languagecode="1033" />
+      </LocalizedNames>
+      <Descriptions>
+        <Description description="PowerApps911" languagecode="1033" />
+      </Descriptions>
+      <EMailAddress xsi:nil="true"></EMailAddress>
+      <SupportingWebsiteUrl xsi:nil="true"></SupportingWebsiteUrl>
+      <CustomizationPrefix>pa911</CustomizationPrefix>
+      <CustomizationOptionValuePrefix>59577</CustomizationOptionValuePrefix>
+      <Addresses>
+        <Address>
+          <AddressNumber>1</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+        <Address>
+          <AddressNumber>2</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+      </Addresses>
+    </Publisher>
+    <RootComponents>
+      <RootComponent type="1" schemaName="cr52a_vegasmappingtable" behavior="0" />
+      <RootComponent type="1" schemaName="cr52a_vegasorderworkshop" behavior="0" />
+      <RootComponent type="1" schemaName="cr52a_vegasproductworkshop" behavior="0" />
+      <RootComponent type="1" schemaName="p911_vegasvendors" behavior="0" />
+      <RootComponent type="1" schemaName="pa911_vegasinventory" behavior="0" />
+      <RootComponent type="1" schemaName="pa911_vegasvendor" behavior="0" />
+      <RootComponent type="9" schemaName="pa911_vendorstatus" behavior="0" />
+      <RootComponent type="20" id="{ab3e00c6-a2b6-f011-bbd2-000d3a99ec73}" behavior="0" />
+      <RootComponent type="29" id="{55e727bf-98b6-f011-bbd2-000d3a99ec73}" behavior="0" />
+      <RootComponent type="29" id="{fa938dad-9db6-f011-bbd2-000d3a99ec73}" behavior="0" />
+      <RootComponent type="300" schemaName="pa911_itinventorymanagement_e54bd" behavior="0" />
+      <RootComponent type="431" schemaName="pa911_vegasinventory pa911_itemphoto" behavior="0" />
+      <RootComponent type="432" schemaName="pa911_vegasinventory" behavior="0" />
+    </RootComponents>
+    <MissingDependencies>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="createdby" displayName="Created By" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="createdon" displayName="Created On" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="createdonbehalfby" displayName="Created By (Delegate)" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="importsequencenumber" displayName="Import Sequence Number" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="modifiedby" displayName="Modified By" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="modifiedon" displayName="Modified On" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="modifiedonbehalfby" displayName="Modified By (Delegate)" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="overriddencreatedon" displayName="Record Created On" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="ownerid" displayName="Owner" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="owningbusinessunit" displayName="Owning Business Unit" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="owningteam" displayName="Owning Team" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="owninguser" displayName="Owning User" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="p911_vegasvendorsid" displayName="Vegas Vendors" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="p911_vendoremail" displayName="Vendor Email" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="p911_vendorregion" displayName="Vendor Region" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="statecode" displayName="Status" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="statuscode" displayName="Status Reason" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="timezoneruleversionnumber" displayName="Time Zone Rule Version Number" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="utcconversiontimezonecode" displayName="UTC Conversion Time Zone Code" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="2" schemaName="versionnumber" displayName="Version Number" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Vegas Vendors Advanced Find View" displayName="Vegas Vendors Advanced Find View" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{2d954710-abe3-4d41-a5f1-e855cc570848}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Quick Find Active Vegas Vendors" displayName="Quick Find Active Vegas Vendors" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{3236e8a0-358c-47e7-9040-b30b02808b07}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Vegas Vendors Associated View" displayName="Vegas Vendors Associated View" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{4fdd189f-d0ac-417b-9ef8-0bb6ac5db3fd}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Inactive Vegas Vendors" displayName="Inactive Vegas Vendors" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{a5c07da1-7c4b-4871-8abe-4a46dfb09e19}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="My Vegas Vendors" displayName="My Vegas Vendors" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{aebf0839-1675-ef11-a670-6045bda745be}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Vegas Vendors Lookup View" displayName="Vegas Vendors Lookup View" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{d9f816b6-d902-44ba-b45a-183fdcc99bd7}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Active Vegas Vendors" displayName="Active Vegas Vendors" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{e5201a11-2338-4f24-b3b4-94f9fdf458d0}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="29" displayName="Vegas Approval" id="{55e727bf-98b6-f011-bbd2-000d3a99ec73}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="60" displayName="Information" parentDisplayName="Vegas Vendors" id="{9ccae0bd-5ca8-49be-bd5a-f90caf78db30}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="60" displayName="Information" parentDisplayName="Vegas Vendors" id="{b175bc54-f4db-41ce-bace-530241ff046d}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="60" displayName="Information" parentDisplayName="Vegas Vendors" id="{b88f8fa9-ec88-4d5a-99a5-31ce2c920246}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="p911_vegasvendors" displayName="Vegas Vendors" solution="Active" />
+        <Dependent type="68" id="{359cbdd6-8013-411d-b38e-8498a8aa530a}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="p911_vendorname" displayName="Vendor Name" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" solution="Active" />
+        <Dependent type="10" schemaName="cr52a_vegasproductworkshop_Vendor_p911_vegasvendors" displayName="cr52a_vegasproductworkshop_Vendor_p911_vegasvendors" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="p911_vendorname" displayName="Vendor Name" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Vegas Vendors Advanced Find View" displayName="Vegas Vendors Advanced Find View" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{2d954710-abe3-4d41-a5f1-e855cc570848}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="p911_vendorname" displayName="Vendor Name" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Quick Find Active Vegas Vendors" displayName="Quick Find Active Vegas Vendors" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{3236e8a0-358c-47e7-9040-b30b02808b07}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="p911_vendorname" displayName="Vendor Name" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Vegas Vendors Associated View" displayName="Vegas Vendors Associated View" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{4fdd189f-d0ac-417b-9ef8-0bb6ac5db3fd}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="p911_vendorname" displayName="Vendor Name" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Inactive Vegas Vendors" displayName="Inactive Vegas Vendors" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{a5c07da1-7c4b-4871-8abe-4a46dfb09e19}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="p911_vendorname" displayName="Vendor Name" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Vegas Vendors Lookup View" displayName="Vegas Vendors Lookup View" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{d9f816b6-d902-44ba-b45a-183fdcc99bd7}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="p911_vendorname" displayName="Vendor Name" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" solution="Active" />
+        <Dependent type="26" schemaName="Active Vegas Vendors" displayName="Active Vegas Vendors" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" id="{e5201a11-2338-4f24-b3b4-94f9fdf458d0}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="p911_vendorname" displayName="Vendor Name" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" solution="Active" />
+        <Dependent type="60" displayName="Information" parentDisplayName="Vegas Vendors" id="{9ccae0bd-5ca8-49be-bd5a-f90caf78db30}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="p911_vendorname" displayName="Vendor Name" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" solution="Active" />
+        <Dependent type="60" displayName="Information" parentDisplayName="Vegas Vendors" id="{b175bc54-f4db-41ce-bace-530241ff046d}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="p911_vendorname" displayName="Vendor Name" parentSchemaName="p911_vegasvendors" parentDisplayName="Vegas Vendors" solution="Active" />
+        <Dependent type="60" displayName="Information" parentDisplayName="Vegas Vendors" id="{b88f8fa9-ec88-4d5a-99a5-31ce2c920246}" />
+      </MissingDependency>
+    </MissingDependencies>
+  </SolutionManifest>
+</ImportExportXml>
